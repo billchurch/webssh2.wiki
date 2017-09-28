@@ -9,7 +9,8 @@
 5. Navigate to **iRules > LX Plugins > Create**
 6. Name: **WebSSH2** (important, name must be identical, imported iRule relies on this)
 7. From Workspace: **WebSSH2**
- 
+
+![iRulesLX Screenshot](https://cloud.githubusercontent.com/assets/1668075/26524806/0d764ba6-430e-11e7-8483-ff978a4bef0f.png)
 ## Step 2: Virtual Server
 Ideally we want this VIP to be SSL, but for the initial testing we can keep it cleartext so it's easier to troubleshoot.
  

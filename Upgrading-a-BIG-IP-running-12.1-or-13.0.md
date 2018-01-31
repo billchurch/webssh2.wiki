@@ -1,6 +1,6 @@
-# Deploying to a BIG-IP running 12.1 - 13.0
+# Upgrading a BIG IP running 12.1 or 13.0
 
-## Step 1: iRules LX Import and Plugin Configuration
+## New iRules LX Workspace Import and Update Plugin Configuration
  
 1. Navigate to **iRules > LX Workspaces > Import**
 2. Name: **WebSSH2-x.y.z** (important, name must be identical, imported iRule relies on this)

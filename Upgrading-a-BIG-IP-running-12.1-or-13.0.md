@@ -5,7 +5,8 @@
 1. Navigate to **iRules > LX Workspaces > Import**
 2. Name: **WebSSH2-x.y.z** (it's a good idea to include the version in the name for future updates)
 ### Option 1: Import specific version from downloaded file
-3. Source: **Archive File: Choose: WebSSH2-_date_-_version_.tgz** most recent version from [the releases section](https://github.com/billchurch/WebSSH2/releases)
+
+3. Source: **Archive File: BIG-IP-ILX-WebSSH2-date-x.y.z.tgz** found in the [latest release](https://github.com/billchurch/WebSSH2/releases/latest). 
 ![](https://raw.githubusercontent.com/billchurch/WebSSH2/master/screenshots/bigip/import-new-workspace.png)
 ### Option 2: Import "current" from URI
 3. Source: **Archive URI: (https://raw.githubusercontent.com/billchurch/WebSSH2/master/bin/BIG-IP-ILX-WebSSH2-current.tgz)**

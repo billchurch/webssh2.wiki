@@ -3,12 +3,12 @@
 ## Step 1: iRules LX Import and Plugin Configuration
  
 1. Navigate to **iRules > LX Workspaces > Import**
-2. Name: **WebSSH2** (important, name must be identical, imported iRule relies on this)
-3. Source: **WebSSH2-_date_-_version_.tgz** most recent version from [the releases section](https://github.com/billchurch/WebSSH2/releases).
+2. Name: **WebSSH2-x.y.z** (it's a good idea to include the version in the name for future updates)
+3. Source: **BIG-IP-ILX-WebSSH2-current.tgz** or the most recent version from [the releases section](https://github.com/billchurch/WebSSH2/releases). You may also import the most recent version from URI directly from github by specifying the raw url https://raw.githubusercontent.com/billchurch/WebSSH2/master/bin/BIG-IP-ILX-WebSSH2-current.tgz
 4. **Import**
 5. Navigate to **iRules > LX Plugins > Create**
-6. Name: **WebSSH2** (important, name must be identical, imported iRule relies on this)
-7. From Workspace: **WebSSH2**
+6. Name: **WebSSH2_plugin** (important, name must be identical, imported iRule relies on this)
+7. From Workspace: **WebSSH2-x.y.z**
 
 ![iRulesLX Screenshot](https://cloud.githubusercontent.com/assets/1668075/26524806/0d764ba6-430e-11e7-8483-ff978a4bef0f.png)
 ## Step 2: Virtual Server
